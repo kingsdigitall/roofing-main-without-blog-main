@@ -1,4 +1,4 @@
-
+import localImages from "@/local-image-paths.json"
 // DEFAULT: Import statements with enhanced error handling for all JSON content files
 let aboutData: any;
 let contactPageDataJson: any;
@@ -274,90 +274,90 @@ function ensureReviewsSection(reviewsSection: any[]): any[] {
 // DEFAULT: Helper function to ensure service data lists have complete data with comprehensive fallbacks
 function ensureServiceDataLists(serviceData: any): any {
   const defaultServiceData = {
-    title: "DEFAULT: Complete Water Damage Restoration Solutions",
+    title: "DEFAULT: Complete Dumpster Rental Solutions",
     p: "",
     lists: [
       {
-        title: "DEFAULT: Emergency Water Damage Restoration in [location]",
+        title: "DEFAULT: Residential Dumpster Rental in [location]",
         description:
-          "DEFAULT: Call Us At [phone]. We offer emergency water damage restoration in [location] for floods, burst pipes, storm damage, and water emergencies.",
-        h2: "DEFAULT: Need Emergency Water Damage Restoration?",
-        p2: "DEFAULT: Emergency water damage restoration in [location] makes it easy to quickly restore your property after floods, leaks, or storm damage. Whether it's residential or commercial property, we've got the expertise for the job. Call Us At [phone]",
-        h3: "DEFAULT: Perfect For All Types of Water Damage",
-        p3: "DEFAULT: Flood damage | Burst pipes | Storm damage | Sewage backup | Appliance leaks | Roof leaks | Basement flooding | Emergency water extraction",
+          "DEFAULT: Call Us At [phone]. We offer residential dumpster rental in [location] for home cleanouts, remodeling, yard waste, and more.",
+        h2: "DEFAULT: Need a Dumpster for Your Home Project?",
+        p2: "DEFAULT: Residential dumpster rental in [location] makes it easy to get rid of clutter, renovation debris, and junk without the trips to the dump. Whether you're clearing the garage or remodeling your kitchen, we've got the right size bin for the job. Call Us At [phone]",
+        h3: "DEFAULT: Perfect For Everyday Home Cleanup",
+        p3: "DEFAULT: Spring cleaning | Garage cleanouts | DIY renovations | Moving day trash | Yard debris | Storm cleanup | Furniture disposal | Basement junk removal",
         seoContent:
-          "DEFAULT: <h2>Emergency Water Damage Restoration in [location]</h2><p>Our emergency water damage restoration service in [location] is designed to quickly restore your property after water emergencies. We provide fast response and complete restoration services, perfect for residential and commercial properties. Call Us At [phone]</p>",
-        slug: "DEFAULT: emergency-water-damage-restoration",
+          "DEFAULT: <h2>Residential Dumpster Rentals in [location]</h2><p>Our residential dumpster rental service in [location] is designed to keep your home projects organized and stress-free. We deliver driveway-friendly bins with flexible rental periods, perfect for cleanups big and small. Call Us At [phone]</p>",
+        slug: "DEFAULT: residential-dumpster-rental",
         imageUrl:
           "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
       },
       {
-        title: "DEFAULT: Commercial Water Damage Restoration in [location]",
+        title: "DEFAULT: Construction Dumpster Rental in [location]",
         description:
-          "DEFAULT: Call Us At [phone]. Dependable commercial water damage restoration in [location] for businesses and commercial properties needing reliable restoration services.",
-        h2: "DEFAULT: Built for Commercial Properties",
-        p2: "DEFAULT: Our commercial water damage restoration in [location] supports businesses, office buildings, and commercial properties with comprehensive restoration services. With fast response and complete restoration, we keep your business running smoothly. Call Us At [phone]",
-        h3: "DEFAULT: Trusted by Local Businesses",
-        p3: "DEFAULT: Office buildings | Retail stores | Restaurants | Warehouses | Manufacturing facilities | Hotels | Medical facilities | Educational institutions",
+          "DEFAULT: Call Us At [phone]. Dependable construction dumpster rental in [location] for contractors and job sites needing fast debris removal.",
+        h2: "DEFAULT: Built for Heavy-Duty Jobs",
+        p2: "DEFAULT: Our construction dumpster rental in [location] supports roofing projects, demolitions, remodels, and large-scale debris hauling. With fast drop-offs and pickup scheduling, you stay on track without waste getting in the way. Call Us At [phone]",
+        h3: "DEFAULT: Trusted by Local Contractors",
+        p3: "DEFAULT: Roofing jobs | Demolition debris | Remodeling waste | Concrete and drywall | Contractor projects | Framing scraps | Window replacements | Flooring tear-outs",
         seoContent:
-          "DEFAULT: <h2>Commercial Water Damage Restoration in [location]</h2><p>We supply reliable commercial water damage restoration in [location] tailored to meet the demanding needs of local businesses and commercial properties. From emergency response to complete restoration, we've got your business covered. Call Us At [phone]</p>",
-        slug: "DEFAULT: commercial-water-damage-restoration",
+          "DEFAULT: <h2>Construction Dumpster Rentals in [location]</h2><p>We supply reliable construction dumpster rental in [location] tailored to meet the fast-paced demands of local contractors and crews. From demo days to final cleanup, we've got your waste covered. Call Us At [phone]</p>",
+        slug: "DEFAULT: construction-dumpster-rental",
         imageUrl:
           "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
       },
       {
-        title: "DEFAULT: Residential Water Damage Restoration in [location]",
+        title: "DEFAULT: Commercial Dumpster Rental in [location]",
         description:
-          "DEFAULT: Call Us At [phone]. Residential water damage restoration in [location] with comprehensive services for homes, apartments, and residential properties.",
-        h2: "DEFAULT: Restore Your Home Quickly",
-        p2: "DEFAULT: Our residential water damage restoration in [location] is ideal for homes, apartments, and residential properties. We provide comprehensive solutions and dependable service with flexible scheduling. Call Us At [phone]",
-        h3: "DEFAULT: Ideal for Home Restoration",
-        p3: "DEFAULT: Single family homes | Apartments | Condominiums | Townhouses | Mobile homes | Basements | Attics | Residential water damage",
+          "DEFAULT: Call Us At [phone]. Commercial dumpster rental in [location] with flexible terms for property managers, retail spaces, and offices.",
+        h2: "DEFAULT: Keep Business Moving, Trash-Free",
+        p2: "DEFAULT: Our commercial dumpster rental in [location] is ideal for business renovations, property cleanouts, and daily operations that generate extra waste. We provide scalable solutions and dependable service with flexible scheduling. Call Us At [phone]",
+        h3: "DEFAULT: Ideal for Business Needs",
+        p3: "DEFAULT: Office cleanouts | Retail renovations | Property management | Warehouse trash | Restaurant remodels | Business relocations | Inventory disposal | Commercial events",
         seoContent:
-          "DEFAULT: <h2>Residential Water Damage Restoration in [location]</h2><p>For dependable residential water damage restoration in [location], homeowners trust us for fast response, quality restoration, and comprehensive services. We help restore your home to pre-loss condition. Call Us At [phone]</p>",
-        slug: "DEFAULT: residential-water-damage-restoration",
+          "DEFAULT: <h2>Commercial Dumpster Rentals in [location]</h2><p>For dependable commercial dumpster rental in [location], businesses trust us for on-time delivery, scalable bin sizes, and flexible pickup schedules. We help keep your workspace clean and efficient. Call Us At [phone]</p>",
+        slug: "DEFAULT: commercial-dumpster-rental",
         imageUrl:
           "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
       },
       {
-        title: "DEFAULT: Storm Damage Restoration in [location]",
+        title: "DEFAULT: Roll Off Dumpster Rental in [location]",
         description:
-          "DEFAULT: Call Us At [phone]. Professional storm damage restoration in [location] for severe weather damage requiring comprehensive restoration services.",
-        h2: "DEFAULT: Complete Storm Damage Restoration Services",
-        p2: "DEFAULT: We provide storm damage restoration in [location] with emergency response and comprehensive services. Choose from complete restoration solutions for your storm damage—no compromising on quality or results. Call Us At [phone]",
-        h3: "DEFAULT: Storm Damage Restoration Works Great For",
-        p3: "DEFAULT: Hurricane damage | Tornado damage | Hail damage | Wind damage | Tree damage | Roof damage | Siding damage | Window damage",
+          "DEFAULT: Call Us At [phone]. Quick and affordable roll off dumpster rental in [location] for residential and commercial projects of all sizes.",
+        h2: "DEFAULT: Easy Roll Off Dumpsters Delivered to You",
+        p2: "DEFAULT: We provide roll off dumpster rental in [location] with same-day or next-day delivery. Choose from multiple bin sizes to match your project—no overpaying, no delays. Call Us At [phone]",
+        h3: "DEFAULT: Roll Off Dumpsters Work Great For",
+        p3: "DEFAULT: Home renovations | Roofing jobs | Office cleanouts | Deck removals | Moving cleanups | Landscaping waste | Construction sites | Bulk trash disposal",
         seoContent:
-          "DEFAULT: <h2>Storm Damage Restoration in [location]</h2><p>Our storm damage restoration service in [location] is comprehensive, professional, and built to restore your property completely. With advanced equipment and expert technicians, your property will be fully restored. Call Us At [phone]</p>",
-        slug: "DEFAULT: storm-damage-restoration",
+          "DEFAULT: <h2>Roll Off Dumpster Rental in [location]</h2><p>Our roll off dumpster rental service in [location] is fast, flexible, and built to make cleanup easy. With driveway-safe placement and responsive pickup, your job stays clean and on track. Call Us At [phone]</p>",
+        slug: "DEFAULT: roll-off-dumpster-rental",
         imageUrl:
           "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
       },
       {
-        title: "DEFAULT: Same Day Water Damage Restoration in [location]",
+        title: "DEFAULT: Same Day Dumpster Rental in [location]",
         description:
-          "DEFAULT: Call Us At [phone]. Get same day water damage restoration in [location] when you're facing an emergency or urgent water damage needs immediate restoration services.",
-        h2: "DEFAULT: Need Water Damage Restoration Fast? We've Got You",
-        p2: "DEFAULT: When time's critical, we're the go-to for same day water damage restoration in [location]. Call in the morning, get emergency response that afternoon—no stress, no wait. Call Us At [phone]",
-        h3: "DEFAULT: Perfect for Emergency Situations",
-        p3: "DEFAULT: Burst pipes | Flooding emergencies | Storm damage | Appliance leaks | Roof leaks | Sewage backups | Emergency water extraction | Critical water damage",
+          "DEFAULT: Call Us At [phone]. Get same day dumpster rental in [location] when you're on a tight deadline or last-minute project needs fast cleanup.",
+        h2: "DEFAULT: Need a Dumpster Fast? We've Got You",
+        p2: "DEFAULT: When time's tight, we're the go-to for same day dumpster rental in [location]. Call in the morning, get your dumpster delivered that afternoon—no stress, no wait. Call Us At [phone]",
+        h3: "DEFAULT: Perfect for Urgent Situations",
+        p3: "DEFAULT: Last-minute renovations | Emergency cleanouts | Contractor delays | Weekend projects | DIY demo jobs | Tenant move-outs | Cleanup deadlines | Real estate flips",
         seoContent:
-          "DEFAULT: <h2>Same Day Water Damage Restoration in [location]</h2><p>Our same day water damage restoration in [location] helps you handle emergency situations fast. With responsive service and immediate availability, you get the restoration you need without delay. Call Us At [phone]</p>",
-        slug: "DEFAULT: same-day-water-damage-restoration",
+          "DEFAULT: <h2>Same Day Dumpster Rental in [location]</h2><p>Our same day dumpster rental in [location] helps you keep projects moving fast. With responsive service and real-time availability, you get the bin you need without missing a beat. Call Us At [phone]</p>",
+        slug: "DEFAULT: same-day-dumpster-rental",
         imageUrl:
           "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
       },
       {
-        title: "DEFAULT: Mold Remediation Services in [location]",
+        title: "DEFAULT: Yard Waste Dumpster Rental in [location]",
         description:
-          "DEFAULT: Call Us At [phone]. Reliable mold remediation services in [location] for mold removal, prevention, and comprehensive mold restoration.",
-        h2: "DEFAULT: Keep Your Property Safe and Mold-Free",
-        p2: "DEFAULT: Our mold remediation services in [location] provide safe, effective mold removal for residential and commercial properties. Keep your property healthy and safe. Call Us At [phone]",
-        h3: "DEFAULT: Great For All Types of Mold Issues",
-        p3: "DEFAULT: Black mold | Toxic mold | Basement mold | Attic mold | Bathroom mold | Crawl space mold | HVAC mold | Post-water damage mold",
+          "DEFAULT: Call Us At [phone]. Affordable yard waste dumpster rental in [location] for landscaping projects, tree removal, and outdoor cleanups.",
+        h2: "DEFAULT: Tackling Yard Work? Let Us Handle the Haul",
+        p2: "DEFAULT: Our yard waste dumpster rental in [location] makes clearing branches, dirt, sod, and clippings easy. Keep your lawn project tidy and dump-free. Call Us At [phone]",
+        h3: "DEFAULT: Great For All Types of Yard Debris",
+        p3: "DEFAULT: Tree limbs | Bush trimmings | Grass clippings | Dirt and sod | Landscaping scraps | Garden cleanups | Storm debris | Backyard renovations",
         seoContent:
-          "DEFAULT: <h2>Mold Remediation Services in [location]</h2><p>Make your property safe with mold remediation services in [location]. We provide complete mold removal and prevention services to protect your property and health. Call Us At [phone]</p>",
-        slug: "DEFAULT: mold-remediation-services",
+          "DEFAULT: <h2>Yard Waste Dumpster Rental in [location]</h2><p>Clean up your yard the smart way with yard waste dumpster rental in [location]. We deliver right to your property and haul it away when you're done. Call Us At [phone]</p>",
+        slug: "DEFAULT: yard-waste-dumpster-rental",
         imageUrl:
           "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
       },
@@ -370,51 +370,55 @@ function ensureServiceDataLists(serviceData: any): any {
 
   const ensuredLists =
     Array.isArray(serviceData.lists) && serviceData.lists.length > 0
-      ? serviceData.lists.map((item: any, index: number) => ({
-          title: getValueOrDefault(
-            item?.title,
-            defaultServiceData.lists[index]?.title ||
-              "DEFAULT: Water Damage Restoration Service",
-          ),
-          description: getValueOrDefault(
-            item?.description,
-            defaultServiceData.lists[index]?.description ||
-              "DEFAULT: Professional water damage restoration service in [location].",
-          ),
-          h2: getValueOrDefault(
-            item?.h2,
-            defaultServiceData.lists[index]?.h2 ||
-              "DEFAULT: Professional Service",
-          ),
-          p2: getValueOrDefault(
-            item?.p2,
-            defaultServiceData.lists[index]?.p2 ||
-              "DEFAULT: Quality water damage restoration service in [location].",
-          ),
-          h3: getValueOrDefault(
-            item?.h3,
-            defaultServiceData.lists[index]?.h3 || "DEFAULT: Service Benefits",
-          ),
-          p3: getValueOrDefault(
-            item?.p3,
-            defaultServiceData.lists[index]?.p3 ||
-              "DEFAULT: Professional solutions for all your needs.",
-          ),
-          seoContent: getValueOrDefault(
-            item?.seoContent,
-            defaultServiceData.lists[index]?.seoContent ||
-              "DEFAULT: <h2>Professional Water Damage Restoration Service</h2><p>Quality restoration service in [location].</p>",
-          ),
-          slug: getValueOrDefault(
-            item?.slug,
-            defaultServiceData.lists[index]?.slug || "default-service",
-          ),
-          imageUrl: getValueOrDefault(
-            item?.imageUrl,
-            defaultServiceData.lists[index]?.imageUrl ||
-              "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
-          ),
-        }))
+      ? serviceData.lists.map((item: any, index: number) => {
+          const localImageList = localImages.servicePage.lists?.[String(index) as keyof typeof localImages.servicePage.lists];
+          return {
+            title: getValueOrDefault(
+              item?.title,
+              defaultServiceData.lists[index]?.title ||
+                "DEFAULT: Dumpster Rental Service",
+            ),
+            description: getValueOrDefault(
+              item?.description,
+              defaultServiceData.lists[index]?.description ||
+                "DEFAULT: Professional dumpster rental service in [location].",
+            ),
+            h2: getValueOrDefault(
+              item?.h2,
+              defaultServiceData.lists[index]?.h2 ||
+                "DEFAULT: Professional Service",
+            ),
+            p2: getValueOrDefault(
+              item?.p2,
+              defaultServiceData.lists[index]?.p2 ||
+                "DEFAULT: Quality dumpster rental service in [location].",
+            ),
+            h3: getValueOrDefault(
+              item?.h3,
+              defaultServiceData.lists[index]?.h3 || "DEFAULT: Service Benefits",
+            ),
+            p3: getValueOrDefault(
+              item?.p3,
+              defaultServiceData.lists[index]?.p3 ||
+                "DEFAULT: Professional solutions for all your needs.",
+            ),
+            seoContent: getValueOrDefault(
+              item?.seoContent,
+              defaultServiceData.lists[index]?.seoContent ||
+                "DEFAULT: <h2>Professional Dumpster Rental Service</h2><p>Quality service in [location].</p>",
+            ),
+            slug: getValueOrDefault(
+              item?.slug,
+              defaultServiceData.lists[index]?.slug || "default-service",
+            ),
+            imageUrl: getValueOrDefault(
+              localImageList && 'imageUrl' in localImageList ? `/servicePage/${localImageList.imageUrl}` : undefined,
+              item?.imageUrl ||
+                defaultServiceData.lists[index]?.imageUrl ||
+                "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
+            ),
+          };
+        })
       : defaultServiceData.lists;
 
   return {
@@ -560,14 +564,14 @@ const contactContent: any = {
   ),
   zipCode: getValueOrDefault(contactDataJson?.zipCode, "DEFAULT: 12345"),
   bannerImage: getValueOrDefault(
-    contactDataJson?.bannerImage,
+    `/ContactInfo/${localImages.ContactInfo.bannerImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   logoImage: getValueOrDefault(
-    contactDataJson?.logoImage,
+    `/ContactInfo/${localImages.ContactInfo.logoImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
-  favicon: getValueOrDefault(contactDataJson?.favicon, "DEFAULT: /favicon.ico"),
+  favicon: getValueOrDefault((localImages.ContactInfo as any)?.favicon ? `/ContactInfo/${(localImages.ContactInfo as any).favicon}` : undefined, "DEFAULT: /favicon.ico"),
   googleAnalytics: getValueOrDefault(
     contactDataJson?.googleAnalytics,
     "DEFAULT: GA_MEASUREMENT_ID",
@@ -604,7 +608,7 @@ const aboutContent: any = {
     "DEFAULT: Your Trusted Partner for Water Damage Restoration Solutions",
   ),
   bannerImage: getValueOrDefault(
-    aboutBannerImage,
+    `/about/${localImages.about.bannerImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   h1Banner: getValueOrDefault(
@@ -620,7 +624,7 @@ const aboutContent: any = {
     "DEFAULT: We provide professional water damage restoration in [location] for homeowners, businesses, and property managers. Whether you're dealing with flood damage, burst pipes, storm damage, or sewage backups, our certified technicians are ready to provide fast, effective restoration services. From water extraction and structural drying to mold remediation and full reconstruction, we handle every aspect of water damage recovery. With 24/7 emergency response, advanced equipment, and direct insurance billing, our service is trusted by customers who need fast and reliable solutions for water damage emergencies.",
   ),
   h2Image: getValueOrDefault(
-    h2Image,
+    `/about/${localImages.about.h2Image}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   missionSection: ensureMissionSection(missionSection),
@@ -649,8 +653,6 @@ const aboutContent: any = {
     };
   })(),
 };
-
-
 
 // DEFAULT: Contact Page Content with comprehensive default fallbacks
 const {
@@ -691,7 +693,7 @@ const contactPageContent: any = {
     "DEFAULT: Emergency Water Damage? Contact Us Now!",
   ),
   bannerImage: getValueOrDefault(
-    contactPageBannerImage,
+    `/contact/${localImages.contact.bannerImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   h1Banner: getValueOrDefault(
@@ -704,7 +706,7 @@ const contactPageContent: any = {
   ),
   h2: getValueOrDefault(h2, "DEFAULT: Get Your Free Water Damage Assessment"),
   h2Image: getValueOrDefault(
-    contacth2Image,
+    `/contact/${localImages.contact.h2Image}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   p2: getValueOrDefault(
@@ -868,7 +870,7 @@ const homePageContent: any = {
     "DEFAULT: Fast, Professional, Reliable",
   ),
   bannerImage: getValueOrDefault(
-    homeBannerImage,
+    `/home/${localImages.home.bannerImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   h1Banner: getValueOrDefault(
@@ -888,7 +890,7 @@ const homePageContent: any = {
     "DEFAULT: We provide the fastest, most reliable water damage restoration service in [location] with certified technicians and comprehensive restoration solutions.",
   ),
   h2Image: getValueOrDefault(
-    homeh2Image,
+    `/home/${localImages.home.h2Image}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   h3: getValueOrDefault(
@@ -900,7 +902,7 @@ const homePageContent: any = {
     "DEFAULT: From flood damage to burst pipes, we have the expertise and equipment to restore your property quickly and efficiently in [location].",
   ),
   h3Image: getValueOrDefault(
-    homeh3Image,
+    `/home/${localImages.home.h3Image}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   mapLink: getValueOrDefault(
@@ -1127,7 +1129,7 @@ const locationPageContent: any = {
     "DEFAULT: Serving [location] and Surrounding Areas",
   ),
   bannerImage: getValueOrDefault(
-    locationBannerImage,
+    `/location/${localImages.location.bannerImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   h1Banner: getValueOrDefault(
@@ -1209,7 +1211,7 @@ const brandsContent: any = {
     "DEFAULT: Learn about our trusted water damage restoration partners and equipment. We use only the highest quality restoration equipment for reliable service in [location].",
   ),
   bannerImage: getValueOrDefault(
-    brandsBannerImage,
+     `/ourBrand/${localImages.ourBrand.bannerImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   h1Banner: getValueOrDefault(
@@ -1222,7 +1224,7 @@ const brandsContent: any = {
     "DEFAULT: We partner with the most reliable suppliers in the industry to ensure you get quality restoration equipment and professional service every time in [location].",
   ),
   h2Image: getValueOrDefault(
-    brandsh2Image,
+    `/ourBrand/${localImages.ourBrand.h2Image}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   brandslist: (() => {
@@ -1336,7 +1338,7 @@ const servicePageContent: any = {
     "DEFAULT: Professional Water Damage Restoration Services",
   ),
   bannerImage: getValueOrDefault(
-    serviceBannerImage,
+    `/servicePage/${localImages.servicePage.bannerImage}`,
     "https://ik.imagekit.io/h7rza8886p/Default1.jpg?updatedAt=1757319001930",
   ),
   h1Banner: getValueOrDefault(
